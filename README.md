@@ -2,20 +2,26 @@
 
 ## What This Folder Contains
 
-- `Skill.md`: the exact extraction template used for each paper summary.
-- `papers/`: downloaded PDFs when legally accessible, or placeholder markdown files when a PDF was not downloaded.
-- `summaries/`: concise engineering-focused paper extractions.
-- `comparison_matrix.md`: one-table comparison for rapid review.
+- `Skill.md`: the exact markdown extraction format used for each paper.
+- `papers/`: numbered PDFs downloaded from legal public sources.
+- `summaries/`: concise engineering summaries aligned to the same extraction template.
+- `comparison_matrix.md`: one-page comparison table for fast manager review.
 
 ## Why These Papers Were Selected
 
-This set focuses on four engineering themes relevant to edge agents: continual learning under device constraints, memory management for efficient inference, prompt/context poisoning risks, and verifier-oriented learning patterns that are adjacent to RELAI.ai-style continual improvement. I prioritized papers from 2022 onward and preferred sources with accessible primary metadata. When a venue or result detail was not directly visible from the accessible source, I marked that gap explicitly rather than guessing.
+These papers were selected from Google Scholar-style topic searches and then verified against primary sources such as arXiv, conference proceedings, or publisher pages. The final set focuses on the three priorities in the current request:
 
-## How `Skill.md` Was Applied
+- continual learning for edge SLMs
+- memory management for edge SLM agents
+- context poisoning, prompt injection, and retrieval poisoning
 
-Each summary uses the same sections:
+I prioritized peer-reviewed papers from 2022 onward with legal public PDFs. Where the requested SharePoint context-poisoning brief was not accessible from this environment, I used peer-reviewed public papers that cover the same threat surface.
 
-- paper metadata
+## How Skill.md Was Applied
+
+Every summary follows the same structure:
+
+- paper information
 - core idea
 - main contribution
 - method
@@ -24,16 +30,28 @@ Each summary uses the same sections:
 - engineering takeaways
 - relevance scoring
 
-The summaries are intentionally concise and written for engineering decision support rather than literature-review prose.
+Facts are separated from interpretation. If a dataset, hardware detail, or result was not visible in the accessible source, it is written as `Not specified`.
 
-## Biggest Findings
+## Top 5 Findings
 
-- Edge continual learning remains dominated by systems constraints: memory budget, scheduling, and bounded adaptation matter as much as model quality.
-- Runtime memory management is now a first-class design problem for agent systems because KV-cache behavior directly affects throughput and deployability.
-- Prompt injection and retrieval poisoning are practical application-layer risks, especially for tool-using or RAG-based agents.
-- Verifier-style supervision is promising for continual agent improvement, but directly peer-reviewed work that cleanly matches "verifiable continual learning for agents" is still sparse; proximate verification papers are more mature than end-to-end agent CL papers.
+1. On-device continual learning is feasible only when update memory, latency, and replay budgets are explicit.
+2. PEFT-style updates are more realistic than full retraining for Phi-4-mini on Jetson-class hardware.
+3. KV-cache management is the central runtime bottleneck once an edge agent keeps longer sessions or serves multiple tasks.
+4. Prompt injection is primarily an interface-boundary problem between trusted instructions and untrusted content.
+5. Retrieval systems can be poisoned or jammed before generation begins, so ingestion and ranking need their own defenses.
+
+## Recommended Architecture Direction for Phi-4-mini on Jetson Orin Nano
+
+Recommended direction:
+
+- Use Phi-4-mini with retrieval-first grounding and a small explicit memory manager instead of increasing context size indefinitely.
+- Split memory into working memory, episodic memory, and curated semantic memory with different write and eviction rules.
+- Prefer PEFT updates such as DoRA-style adapters for approved refreshes instead of unrestricted online fine-tuning.
+- Add a replay and evaluation loop around the agent so failures can be re-scored before any update is promoted.
+- Enforce prompt/data separation and run prompt-injection plus retrieval-poisoning regression tests before deployment.
 
 ## Notes
 
-- I used placeholders in `papers/` where a PDF was not downloaded during collection.
-- Two papers are included for topic coverage with explicit source-verification caveats rather than inferred metadata.
+- The SharePoint file `Context Poisoning.docx` could not be accessed from this environment, so the context-poisoning section is grounded in peer-reviewed public papers instead.
+- This version contains 10 peer-reviewed papers.
+- All files in `papers/` are from legal public sources.
