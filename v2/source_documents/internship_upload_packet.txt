@@ -1,0 +1,318 @@
+Week 9 Research Version 2 - Internship Upload Packet
+
+This packet lists the research source documents collected for the Version 2 expansion.
+
+Downloaded paper PDFs: 48
+Web-only sources (not PDFs): 12
+
+
+Context Poisoning
+-----------------
+01. Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection
+Source: https://arxiv.org/abs/2302.12173
+Status: downloaded
+Local file: context_poisoning_01_Not What Youve Signed Up For Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.pdf
+
+02. PromptInject: Prompt Injection Attack Against LLM-Integrated Applications
+Source: https://arxiv.org/abs/2403.04957
+Status: downloaded
+Local file: context_poisoning_02_PromptInject Prompt Injection Attack Against LLM-Integrated Applications.pdf
+
+03. An Early Categorization of Prompt Injection Attacks on Large Language Models
+Source: https://arxiv.org/abs/2402.00898
+Status: downloaded
+Local file: context_poisoning_03_An Early Categorization of Prompt Injection Attacks on Large Language Models.pdf
+
+04. Universal and Transferable Adversarial Attacks on Aligned Language Models
+Source: https://arxiv.org/abs/2307.15043
+Status: downloaded
+Local file: context_poisoning_04_Universal and Transferable Adversarial Attacks on Aligned Language Models.pdf
+
+05. JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models
+Source: https://arxiv.org/abs/2404.01318
+Status: downloaded
+Local file: context_poisoning_05_JailbreakBench An Open Robustness Benchmark for Jailbreaking Large Language Models.pdf
+
+06. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
+Source: https://arxiv.org/abs/2501.17344
+Status: downloaded
+Local file: context_poisoning_06_AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf
+
+07. Backdoored Retrievers for Prompt Injection Attacks on Retrieval Augmented Generation of Large Language Models
+Source: https://arxiv.org/abs/2410.14479
+Status: downloaded
+Local file: context_poisoning_07_Backdoored Retrievers for Prompt Injection Attacks on Retrieval Augmented Generation of Large Language Models.pdf
+
+08. PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models
+Source: https://arxiv.org/abs/2402.07867
+Status: downloaded
+Local file: context_poisoning_08_PoisonedRAG Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.pdf
+
+09. RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation
+Source: https://arxiv.org/abs/2507.08862
+Status: downloaded
+Local file: context_poisoning_09_RAG Safety Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation.pdf
+
+10. POISONCRAFT: Practical Poisoning of Retrieval-Augmented Generation for Large Language Models
+Source: https://arxiv.org/abs/2505.06579
+Status: downloaded
+Local file: context_poisoning_10_POISONCRAFT Practical Poisoning of Retrieval-Augmented Generation for Large Language Models.pdf
+
+11. Secure Retrieval-Augmented Generation against Poisoning Attacks
+Source: https://arxiv.org/abs/2510.25025
+Status: downloaded
+Local file: context_poisoning_11_Secure Retrieval-Augmented Generation against Poisoning Attacks.pdf
+
+12. Defending Against Indirect Prompt Injection Attacks With Spotlighting
+Source: https://www.anthropic.com/engineering/defending-against-indirect-prompt-injection-attacks-with-spotlighting
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+13. Many-Shot Jailbreaking
+Source: https://www.anthropic.com/research/many-shot-jailbreaking
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+14. AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models
+Source: https://arxiv.org/abs/2310.04451
+Status: downloaded
+Local file: context_poisoning_14_AutoDAN Generating Stealthy Jailbreak Prompts on Aligned Large Language Models.pdf
+
+15. Jailbroken: How Does LLM Safety Training Fail?
+Source: https://arxiv.org/abs/2307.02483
+Status: downloaded
+Local file: context_poisoning_15_Jailbroken How Does LLM Safety Training Fail.pdf
+
+
+Continual Learning Edge Slms
+----------------------------
+01. LoRA: Low-Rank Adaptation of Large Language Models
+Source: https://arxiv.org/abs/2106.09685
+Status: downloaded
+Local file: continual_learning_edge_slms_01_LoRA Low-Rank Adaptation of Large Language Models.pdf
+
+02. Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning
+Source: https://arxiv.org/abs/2205.05638
+Status: downloaded
+Local file: continual_learning_edge_slms_02_Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning.pdf
+
+03. QLoRA: Efficient Finetuning of Quantized LLMs
+Source: https://arxiv.org/abs/2305.14314
+Status: downloaded
+Local file: continual_learning_edge_slms_03_QLoRA Efficient Finetuning of Quantized LLMs.pdf
+
+04. AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning
+Source: https://arxiv.org/abs/2303.10512
+Status: downloaded
+Local file: continual_learning_edge_slms_04_AdaLoRA Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.pdf
+
+05. OFT: Efficient Fine-Tuning of Transformers via Orthogonal Finetuning
+Source: https://arxiv.org/abs/2306.07280
+Status: downloaded
+Local file: continual_learning_edge_slms_05_OFT Efficient Fine-Tuning of Transformers via Orthogonal Finetuning.pdf
+
+06. Direct Preference Optimization: Your Language Model is Secretly a Reward Model
+Source: https://arxiv.org/abs/2305.18290
+Status: downloaded
+Local file: continual_learning_edge_slms_06_Direct Preference Optimization Your Language Model is Secretly a Reward Model.pdf
+
+07. Model Soups: Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy without Increasing Inference Time
+Source: https://arxiv.org/abs/2203.05482
+Status: downloaded
+Local file: continual_learning_edge_slms_07_Model Soups Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy without Increasing Inference Time.pdf
+
+08. TIES-Merging: Resolving Interference When Merging Models
+Source: https://arxiv.org/abs/2306.01708
+Status: downloaded
+Local file: continual_learning_edge_slms_08_TIES-Merging Resolving Interference When Merging Models.pdf
+
+09. Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models
+Source: https://arxiv.org/abs/2408.09053
+Status: downloaded
+Local file: continual_learning_edge_slms_09_Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models.pdf
+
+10. Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need
+Source: https://arxiv.org/abs/2406.03216
+Status: downloaded
+Local file: continual_learning_edge_slms_10_Choice of PEFT Technique in Continual Learning Prompt Tuning is Not All You Need.pdf
+
+11. Continual Learning for Large Language Models: A Survey
+Source: https://arxiv.org/abs/2402.01364
+Status: downloaded
+Local file: continual_learning_edge_slms_11_Continual Learning for Large Language Models A Survey.pdf
+
+12. AdapterFusion: Non-Destructive Task Composition for Transfer Learning
+Source: https://aclanthology.org/2021.eacl-main.39/
+Status: downloaded
+Local file: continual_learning_edge_slms_12_AdapterFusion Non-Destructive Task Composition for Transfer Learning.pdf
+
+13. Learning without Forgetting
+Source: https://arxiv.org/abs/1606.09282
+Status: downloaded
+Local file: continual_learning_edge_slms_13_Learning without Forgetting.pdf
+
+14. Overcoming Catastrophic Forgetting in Neural Networks
+Source: https://www.pnas.org/doi/10.1073/pnas.1611835114
+Status: downloaded
+Local file: continual_learning_edge_slms_14_Overcoming Catastrophic Forgetting in Neural Networks.pdf
+
+15. Continual Learning Through Synaptic Intelligence
+Source: https://proceedings.mlr.press/v70/zenke17a.html
+Status: downloaded
+Local file: continual_learning_edge_slms_15_Continual Learning Through Synaptic Intelligence.pdf
+
+
+Evaluation Systems
+------------------
+01. HELM: Holistic Evaluation of Language Models
+Source: https://arxiv.org/abs/2211.09110
+Status: downloaded
+Local file: evaluation_systems_01_HELM Holistic Evaluation of Language Models.pdf
+
+02. A Survey on Evaluation of Large Language Models
+Source: https://arxiv.org/abs/2307.03109
+Status: downloaded
+Local file: evaluation_systems_02_A Survey on Evaluation of Large Language Models.pdf
+
+03. AgentBench: Evaluating LLMs as Agents
+Source: https://arxiv.org/abs/2308.03688
+Status: downloaded
+Local file: evaluation_systems_03_AgentBench Evaluating LLMs as Agents.pdf
+
+04. SWE-bench: Can Language Models Resolve Real-World GitHub Issues?
+Source: https://arxiv.org/abs/2310.06770
+Status: downloaded
+Local file: evaluation_systems_04_SWE-bench Can Language Models Resolve Real-World GitHub Issues.pdf
+
+05. tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Customer Service
+Source: https://arxiv.org/abs/2406.12045
+Status: downloaded
+Local file: evaluation_systems_05_tau-bench A Benchmark for Tool-Agent-User Interaction in Real-World Customer Service.pdf
+
+06. OpenAI Evals
+Source: https://github.com/openai/evals
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+07. LangSmith Evaluation and Observability
+Source: https://docs.smith.langchain.com/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+08. Braintrust Evals and Traces
+Source: https://www.braintrust.dev/docs
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+09. Arize Phoenix for LLM Observability and Evaluation
+Source: https://phoenix.arize.com/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+10. Weights & Biases Weave
+Source: https://wandb.ai/site/weave
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+11. Helicone LLM Observability
+Source: https://docs.helicone.ai/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+12. DeepEval
+Source: https://docs.confident-ai.com/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+13. Inspect Evals
+Source: https://inspect.aisi.org.uk/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+14. DSPy Assertions and Evaluation Patterns
+Source: https://dspy.ai/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+15. TruLens for LLM Evaluation
+Source: https://www.trulens.org/
+Status: skipped_web_only
+Note: Source used for research is a web-only doc/report page, not a paper PDF endpoint.
+
+
+Memory Management Edge Agents
+-----------------------------
+01. MemGPT: Towards LLMs as Operating Systems
+Source: https://arxiv.org/abs/2310.08560
+Status: downloaded
+Local file: memory_management_edge_agents_01_MemGPT Towards LLMs as Operating Systems.pdf
+
+02. MemoryBank: Enhancing Large Language Models with Long-Term Memory
+Source: https://arxiv.org/abs/2305.10250
+Status: downloaded
+Local file: memory_management_edge_agents_02_MemoryBank Enhancing Large Language Models with Long-Term Memory.pdf
+
+03. LONGMEM: Augmenting Language Models with Long-Term Memory
+Source: https://arxiv.org/abs/2306.07174
+Status: downloaded
+Local file: memory_management_edge_agents_03_LONGMEM Augmenting Language Models with Long-Term Memory.pdf
+
+04. Generative Agents: Interactive Simulacra of Human Behavior
+Source: https://arxiv.org/abs/2304.03442
+Status: downloaded
+Local file: memory_management_edge_agents_04_Generative Agents Interactive Simulacra of Human Behavior.pdf
+
+05. Reflexion: Language Agents with Verbal Reinforcement Learning
+Source: https://arxiv.org/abs/2303.11366
+Status: downloaded
+Local file: memory_management_edge_agents_05_Reflexion Language Agents with Verbal Reinforcement Learning.pdf
+
+06. Voyager: An Open-Ended Embodied Agent with Large Language Models
+Source: https://arxiv.org/abs/2305.16291
+Status: downloaded
+Local file: memory_management_edge_agents_06_Voyager An Open-Ended Embodied Agent with Large Language Models.pdf
+
+07. HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models
+Source: https://arxiv.org/abs/2405.14831
+Status: downloaded
+Local file: memory_management_edge_agents_07_HippoRAG Neurobiologically Inspired Long-Term Memory for Large Language Models.pdf
+
+08. Self-Refine: Iterative Refinement with Self-Feedback
+Source: https://arxiv.org/abs/2303.17651
+Status: downloaded
+Local file: memory_management_edge_agents_08_Self-Refine Iterative Refinement with Self-Feedback.pdf
+
+09. Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention
+Source: https://arxiv.org/abs/2404.07143
+Status: downloaded
+Local file: memory_management_edge_agents_09_Leave No Context Behind Efficient Infinite Context Transformers with Infini-attention.pdf
+
+10. LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models
+Source: https://arxiv.org/abs/2402.13718
+Status: downloaded
+Local file: memory_management_edge_agents_10_LM-Infinite Zero-Shot Extreme Length Generalization for Large Language Models.pdf
+
+11. H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models
+Source: https://arxiv.org/abs/2306.14048
+Status: downloaded
+Local file: memory_management_edge_agents_11_H2O Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.pdf
+
+12. StreamingLLM: Efficient Streaming Language Models with Attention Sinks
+Source: https://arxiv.org/abs/2309.17453
+Status: downloaded
+Local file: memory_management_edge_agents_12_StreamingLLM Efficient Streaming Language Models with Attention Sinks.pdf
+
+13. SnapKV: LLM Knows What You are Looking for Before Generation
+Source: https://arxiv.org/abs/2404.14469
+Status: downloaded
+Local file: memory_management_edge_agents_13_SnapKV LLM Knows What You are Looking for Before Generation.pdf
+
+14. RULER: What's the Real Context Size of Your Long-Context Language Models?
+Source: https://arxiv.org/abs/2404.06654
+Status: downloaded
+Local file: memory_management_edge_agents_14_RULER Whats the Real Context Size of Your Long-Context Language Models.pdf
+
+15. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+Source: https://arxiv.org/abs/2005.11401
+Status: downloaded
+Local file: memory_management_edge_agents_15_Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf

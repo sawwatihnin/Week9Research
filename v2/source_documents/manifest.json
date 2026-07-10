@@ -1,0 +1,602 @@
+[
+  {
+    "topic": "context_poisoning",
+    "num": "01",
+    "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "source_link": "https://arxiv.org/abs/2302.12173",
+    "pdf_url": "https://arxiv.org/pdf/2302.12173.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_01_Not What Youve Signed Up For Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "02",
+    "title": "PromptInject: Prompt Injection Attack Against LLM-Integrated Applications",
+    "source_link": "https://arxiv.org/abs/2403.04957",
+    "pdf_url": "https://arxiv.org/pdf/2403.04957.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_02_PromptInject Prompt Injection Attack Against LLM-Integrated Applications.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "03",
+    "title": "An Early Categorization of Prompt Injection Attacks on Large Language Models",
+    "source_link": "https://arxiv.org/abs/2402.00898",
+    "pdf_url": "https://arxiv.org/pdf/2402.00898.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_03_An Early Categorization of Prompt Injection Attacks on Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "04",
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+    "source_link": "https://arxiv.org/abs/2307.15043",
+    "pdf_url": "https://arxiv.org/pdf/2307.15043.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_04_Universal and Transferable Adversarial Attacks on Aligned Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "05",
+    "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+    "source_link": "https://arxiv.org/abs/2404.01318",
+    "pdf_url": "https://arxiv.org/pdf/2404.01318.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_05_JailbreakBench An Open Robustness Benchmark for Jailbreaking Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "06",
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "source_link": "https://arxiv.org/abs/2501.17344",
+    "pdf_url": "https://arxiv.org/pdf/2501.17344.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_06_AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "07",
+    "title": "Backdoored Retrievers for Prompt Injection Attacks on Retrieval Augmented Generation of Large Language Models",
+    "source_link": "https://arxiv.org/abs/2410.14479",
+    "pdf_url": "https://arxiv.org/pdf/2410.14479.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_07_Backdoored Retrievers for Prompt Injection Attacks on Retrieval Augmented Generation of Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "08",
+    "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+    "source_link": "https://arxiv.org/abs/2402.07867",
+    "pdf_url": "https://arxiv.org/pdf/2402.07867.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_08_PoisonedRAG Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "09",
+    "title": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+    "source_link": "https://arxiv.org/abs/2507.08862",
+    "pdf_url": "https://arxiv.org/pdf/2507.08862.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_09_RAG Safety Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "10",
+    "title": "POISONCRAFT: Practical Poisoning of Retrieval-Augmented Generation for Large Language Models",
+    "source_link": "https://arxiv.org/abs/2505.06579",
+    "pdf_url": "https://arxiv.org/pdf/2505.06579.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_10_POISONCRAFT Practical Poisoning of Retrieval-Augmented Generation for Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "11",
+    "title": "Secure Retrieval-Augmented Generation against Poisoning Attacks",
+    "source_link": "https://arxiv.org/abs/2510.25025",
+    "pdf_url": "https://arxiv.org/pdf/2510.25025.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_11_Secure Retrieval-Augmented Generation against Poisoning Attacks.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "12",
+    "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+    "source_link": "https://www.anthropic.com/engineering/defending-against-indirect-prompt-injection-attacks-with-spotlighting",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "13",
+    "title": "Many-Shot Jailbreaking",
+    "source_link": "https://www.anthropic.com/research/many-shot-jailbreaking",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "14",
+    "title": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+    "source_link": "https://arxiv.org/abs/2310.04451",
+    "pdf_url": "https://arxiv.org/pdf/2310.04451.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_14_AutoDAN Generating Stealthy Jailbreak Prompts on Aligned Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "context_poisoning",
+    "num": "15",
+    "title": "Jailbroken: How Does LLM Safety Training Fail?",
+    "source_link": "https://arxiv.org/abs/2307.02483",
+    "pdf_url": "https://arxiv.org/pdf/2307.02483.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/context_poisoning_15_Jailbroken How Does LLM Safety Training Fail.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "01",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "source_link": "https://arxiv.org/abs/2106.09685",
+    "pdf_url": "https://arxiv.org/pdf/2106.09685.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_01_LoRA Low-Rank Adaptation of Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "02",
+    "title": "Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning",
+    "source_link": "https://arxiv.org/abs/2205.05638",
+    "pdf_url": "https://arxiv.org/pdf/2205.05638.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_02_Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "03",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "source_link": "https://arxiv.org/abs/2305.14314",
+    "pdf_url": "https://arxiv.org/pdf/2305.14314.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_03_QLoRA Efficient Finetuning of Quantized LLMs.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "04",
+    "title": "AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning",
+    "source_link": "https://arxiv.org/abs/2303.10512",
+    "pdf_url": "https://arxiv.org/pdf/2303.10512.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_04_AdaLoRA Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "05",
+    "title": "OFT: Efficient Fine-Tuning of Transformers via Orthogonal Finetuning",
+    "source_link": "https://arxiv.org/abs/2306.07280",
+    "pdf_url": "https://arxiv.org/pdf/2306.07280.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_05_OFT Efficient Fine-Tuning of Transformers via Orthogonal Finetuning.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "06",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "source_link": "https://arxiv.org/abs/2305.18290",
+    "pdf_url": "https://arxiv.org/pdf/2305.18290.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_06_Direct Preference Optimization Your Language Model is Secretly a Reward Model.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "07",
+    "title": "Model Soups: Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy without Increasing Inference Time",
+    "source_link": "https://arxiv.org/abs/2203.05482",
+    "pdf_url": "https://arxiv.org/pdf/2203.05482.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_07_Model Soups Averaging Weights of Multiple Fine-Tuned Models Improves Accuracy without Increasing Inference Time.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "08",
+    "title": "TIES-Merging: Resolving Interference When Merging Models",
+    "source_link": "https://arxiv.org/abs/2306.01708",
+    "pdf_url": "https://arxiv.org/pdf/2306.01708.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_08_TIES-Merging Resolving Interference When Merging Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "09",
+    "title": "Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models",
+    "source_link": "https://arxiv.org/abs/2408.09053",
+    "pdf_url": "https://arxiv.org/pdf/2408.09053.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_09_Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "10",
+    "title": "Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need",
+    "source_link": "https://arxiv.org/abs/2406.03216",
+    "pdf_url": "https://arxiv.org/pdf/2406.03216.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_10_Choice of PEFT Technique in Continual Learning Prompt Tuning is Not All You Need.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "11",
+    "title": "Continual Learning for Large Language Models: A Survey",
+    "source_link": "https://arxiv.org/abs/2402.01364",
+    "pdf_url": "https://arxiv.org/pdf/2402.01364.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_11_Continual Learning for Large Language Models A Survey.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "12",
+    "title": "AdapterFusion: Non-Destructive Task Composition for Transfer Learning",
+    "source_link": "https://aclanthology.org/2021.eacl-main.39/",
+    "pdf_url": "https://arxiv.org/pdf/2005.00247",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_12_AdapterFusion Non-Destructive Task Composition for Transfer Learning.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "13",
+    "title": "Learning without Forgetting",
+    "source_link": "https://arxiv.org/abs/1606.09282",
+    "pdf_url": "https://arxiv.org/pdf/1606.09282.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_13_Learning without Forgetting.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "14",
+    "title": "Overcoming Catastrophic Forgetting in Neural Networks",
+    "source_link": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+    "pdf_url": "https://arxiv.org/pdf/1612.00796",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_14_Overcoming Catastrophic Forgetting in Neural Networks.pdf",
+    "note": null
+  },
+  {
+    "topic": "continual_learning_edge_slms",
+    "num": "15",
+    "title": "Continual Learning Through Synaptic Intelligence",
+    "source_link": "https://proceedings.mlr.press/v70/zenke17a.html",
+    "pdf_url": "https://proceedings.mlr.press/v70/zenke17a/zenke17a.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/continual_learning_edge_slms_15_Continual Learning Through Synaptic Intelligence.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "01",
+    "title": "HELM: Holistic Evaluation of Language Models",
+    "source_link": "https://arxiv.org/abs/2211.09110",
+    "pdf_url": "https://arxiv.org/pdf/2211.09110.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/evaluation_systems_01_HELM Holistic Evaluation of Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "02",
+    "title": "A Survey on Evaluation of Large Language Models",
+    "source_link": "https://arxiv.org/abs/2307.03109",
+    "pdf_url": "https://arxiv.org/pdf/2307.03109.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/evaluation_systems_02_A Survey on Evaluation of Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "03",
+    "title": "AgentBench: Evaluating LLMs as Agents",
+    "source_link": "https://arxiv.org/abs/2308.03688",
+    "pdf_url": "https://arxiv.org/pdf/2308.03688.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/evaluation_systems_03_AgentBench Evaluating LLMs as Agents.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "04",
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "source_link": "https://arxiv.org/abs/2310.06770",
+    "pdf_url": "https://arxiv.org/pdf/2310.06770.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/evaluation_systems_04_SWE-bench Can Language Models Resolve Real-World GitHub Issues.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "05",
+    "title": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Customer Service",
+    "source_link": "https://arxiv.org/abs/2406.12045",
+    "pdf_url": "https://arxiv.org/pdf/2406.12045.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/evaluation_systems_05_tau-bench A Benchmark for Tool-Agent-User Interaction in Real-World Customer Service.pdf",
+    "note": null
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "06",
+    "title": "OpenAI Evals",
+    "source_link": "https://github.com/openai/evals",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "07",
+    "title": "LangSmith Evaluation and Observability",
+    "source_link": "https://docs.smith.langchain.com/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "08",
+    "title": "Braintrust Evals and Traces",
+    "source_link": "https://www.braintrust.dev/docs",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "09",
+    "title": "Arize Phoenix for LLM Observability and Evaluation",
+    "source_link": "https://phoenix.arize.com/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "10",
+    "title": "Weights & Biases Weave",
+    "source_link": "https://wandb.ai/site/weave",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "11",
+    "title": "Helicone LLM Observability",
+    "source_link": "https://docs.helicone.ai/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "12",
+    "title": "DeepEval",
+    "source_link": "https://docs.confident-ai.com/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "13",
+    "title": "Inspect Evals",
+    "source_link": "https://inspect.aisi.org.uk/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "14",
+    "title": "DSPy Assertions and Evaluation Patterns",
+    "source_link": "https://dspy.ai/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "evaluation_systems",
+    "num": "15",
+    "title": "TruLens for LLM Evaluation",
+    "source_link": "https://www.trulens.org/",
+    "pdf_url": null,
+    "status": "skipped_web_only",
+    "file": null,
+    "note": "Source used for research is a web-only doc/report page, not a paper PDF endpoint."
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "01",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "source_link": "https://arxiv.org/abs/2310.08560",
+    "pdf_url": "https://arxiv.org/pdf/2310.08560.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_01_MemGPT Towards LLMs as Operating Systems.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "02",
+    "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+    "source_link": "https://arxiv.org/abs/2305.10250",
+    "pdf_url": "https://arxiv.org/pdf/2305.10250.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_02_MemoryBank Enhancing Large Language Models with Long-Term Memory.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "03",
+    "title": "LONGMEM: Augmenting Language Models with Long-Term Memory",
+    "source_link": "https://arxiv.org/abs/2306.07174",
+    "pdf_url": "https://arxiv.org/pdf/2306.07174.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_03_LONGMEM Augmenting Language Models with Long-Term Memory.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "04",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "source_link": "https://arxiv.org/abs/2304.03442",
+    "pdf_url": "https://arxiv.org/pdf/2304.03442.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_04_Generative Agents Interactive Simulacra of Human Behavior.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "05",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "source_link": "https://arxiv.org/abs/2303.11366",
+    "pdf_url": "https://arxiv.org/pdf/2303.11366.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_05_Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "06",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "source_link": "https://arxiv.org/abs/2305.16291",
+    "pdf_url": "https://arxiv.org/pdf/2305.16291.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_06_Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "07",
+    "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "source_link": "https://arxiv.org/abs/2405.14831",
+    "pdf_url": "https://arxiv.org/pdf/2405.14831.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_07_HippoRAG Neurobiologically Inspired Long-Term Memory for Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "08",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "source_link": "https://arxiv.org/abs/2303.17651",
+    "pdf_url": "https://arxiv.org/pdf/2303.17651.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_08_Self-Refine Iterative Refinement with Self-Feedback.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "09",
+    "title": "Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention",
+    "source_link": "https://arxiv.org/abs/2404.07143",
+    "pdf_url": "https://arxiv.org/pdf/2404.07143.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_09_Leave No Context Behind Efficient Infinite Context Transformers with Infini-attention.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "10",
+    "title": "LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models",
+    "source_link": "https://arxiv.org/abs/2402.13718",
+    "pdf_url": "https://arxiv.org/pdf/2402.13718.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_10_LM-Infinite Zero-Shot Extreme Length Generalization for Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "11",
+    "title": "H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models",
+    "source_link": "https://arxiv.org/abs/2306.14048",
+    "pdf_url": "https://arxiv.org/pdf/2306.14048.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_11_H2O Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "12",
+    "title": "StreamingLLM: Efficient Streaming Language Models with Attention Sinks",
+    "source_link": "https://arxiv.org/abs/2309.17453",
+    "pdf_url": "https://arxiv.org/pdf/2309.17453.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_12_StreamingLLM Efficient Streaming Language Models with Attention Sinks.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "13",
+    "title": "SnapKV: LLM Knows What You are Looking for Before Generation",
+    "source_link": "https://arxiv.org/abs/2404.14469",
+    "pdf_url": "https://arxiv.org/pdf/2404.14469.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_13_SnapKV LLM Knows What You are Looking for Before Generation.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "14",
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "source_link": "https://arxiv.org/abs/2404.06654",
+    "pdf_url": "https://arxiv.org/pdf/2404.06654.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_14_RULER Whats the Real Context Size of Your Long-Context Language Models.pdf",
+    "note": null
+  },
+  {
+    "topic": "memory_management_edge_agents",
+    "num": "15",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "source_link": "https://arxiv.org/abs/2005.11401",
+    "pdf_url": "https://arxiv.org/pdf/2005.11401.pdf",
+    "status": "downloaded",
+    "file": "/Users/saw/Documents/utilyst nano/Week9Research/v2/source_documents/pdfs/memory_management_edge_agents_15_Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf",
+    "note": null
+  }
+]
